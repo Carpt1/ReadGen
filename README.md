@@ -1,16 +1,34 @@
-# React + Vite
+# ReadGen
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-Currently, two official plugins are available:
+Генератор для Readme
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Особенности
 
-## React Compiler
+Автодеплой через CI/CD: сборка и публикация на GitHub Pages по пушу в main или вручную через workflow_dispatch
+Настроенный base-путь: корректная раздача статики из подкаталога /ReadGen/
+Быстрый фронтенд-стек: мгновенная сборка через Vite и стилизация на Tailwind CSS (@tailwindcss/vite)
+Отмена устаревших сборок: concurrency с cancel-in-progress: true не гоняет лишние параллельные деплои
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Стек технологий
 
-## Expanding the Oxlint configuration
+- **Фронтенд: React**
+- **Vite Стили: Tailwind CSS (@tailwindcss/vite) Языки / разметка: JavaScript (ESM)**
+- **HTML**
+- **CSS Сборка и деплой: GitHub Actions**
+- **GitHub Pages**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🗺 Дорожная карта
+
+- [x] Базовый функционал (MVP)
+- [ ] Тёмная и светлая темы
+- [ ] Экспорт в PDF
+
+## 📄 Лицензия
+
+Распространяется под лицензией **MIT**.
+
+## 👤 Автор
+
+- GitBranch: [@Carpt1](https://github.com/Carpt1)
